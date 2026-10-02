@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:yatmo_map/Resources/Private/Language/locallang.xlf" date="2026-10-02T00:00:00Z" product-name="yatmo_map">
+		<header/>
+		<body>
+			<trans-unit id="extension.title">
+				<source>Yatmo neighbourhood map</source>
+			</trans-unit>
+			<trans-unit id="map.title">
+				<source>Map and neighbourhood of the property</source>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

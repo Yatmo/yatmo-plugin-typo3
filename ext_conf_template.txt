@@ -1,0 +1,44 @@
+# cat=basic/enable/10; type=string; label=Licence key: Your Yatmo frontend key, the one locked to your domains; written into the map iframe. https://documentation.yatmo.com/license
+licenseKey =
+
+# cat=basic/enable/20; type=string; label=Backend key (optional): Used for the server calls (neighbourhood text, places, geocoding) when your licence has a separate backend key. Empty: the licence key is used.
+backendKey =
+
+# cat=basic/enable/30; type=options[AL,AT,AU,BA,BE,BG,CA,CH,CY,DE,ES,FR,GR,HR,IE,IT,LU,MA,ME,MT,NL,PT,RS,SI,UK]; label=Country of your properties
+country = BE
+
+# cat=basic/enable/40; type=string; label=Language: EN, FR, NL, DE... Empty: the language of the current site language.
+language =
+
+# cat=basic/enable/50; type=int+; label=Cache of the text and the places, in days (0 disables it)
+cacheDays = 30
+
+# cat=map/10; type=options[overlay,overlay-scores,map-top,map,summary,summary-tabs]; label=Default layout of the map
+mode = overlay
+
+# cat=map/20; type=string; label=Default height of the map (pixels or a CSS length)
+height = 560
+
+# cat=map/30; type=int+; label=Default zoom (7 to 20)
+zoom = 15
+
+# cat=map/40; type=options[Liberty=1,Basic=2,Bright=3,3D=4,Positron=5,Dark=6,Liberty Stonehedge=7]; label=Default map style
+mapStyle = 1
+
+# cat=map/50; type=string; label=Accent colour
+accentColor = #428BFF
+
+# cat=map/60; type=options[pin,circle]; label=Default marker: pin, or circle for discreet listings
+marker = pin
+
+# cat=map/70; type=options[off,left,right]; label=Isochrones panel
+isochrone = off
+
+# cat=map/80; type=options[off,left,right,popup]; label=Routes panel
+routeFrom = off
+
+# cat=text/10; type=string; label=Default heading level of the text (h2 to h6)
+textHeading = h3
+
+# cat=text/20; type=options[street-city,city,generic]; label=Headings name the street then the city, the city only (discreet), or neither
+textTitles = street-city

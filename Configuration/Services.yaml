@@ -1,0 +1,25 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  Yatmo\YatmoMap\:
+    resource: '../Classes/*'
+    exclude: '../Classes/Rendering/*'
+
+  Yatmo\YatmoMap\Service\YatmoService:
+    public: true
+    arguments:
+      $cache: '@cache.yatmo_map'
+
+  # ViewHelpers are created by Fluid through the container: they must be public.
+  Yatmo\YatmoMap\ViewHelpers\:
+    resource: '../Classes/ViewHelpers/*'
+    public: true
+
+  # The cache declared in ext_localconf.php, exposed as a service (the container is compiled before ext_localconf runs).
+  cache.yatmo_map:
+    class: TYPO3\CMS\Core\Cache\Frontend\FrontendInterface
+    factory: ['@TYPO3\CMS\Core\Cache\CacheManager', 'getCache']
+    arguments: ['yatmo_map']

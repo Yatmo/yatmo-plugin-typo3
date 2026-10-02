@@ -1,0 +1,43 @@
+{
+    "name": "yatmo/typo3-yatmo-map",
+    "description": "Real estate map, points of interest with travel times and an indexable neighbourhood text on TYPO3 property pages, from Yatmo: three Fluid ViewHelpers (map, places, text), extension settings for the key and defaults, caching. TYPO3 12, 13 and 14.",
+    "type": "typo3-cms-extension",
+    "license": "GPL-2.0-or-later",
+    "version": "1.0.0",
+    "keywords": ["TYPO3", "extension", "yatmo", "real-estate", "map", "points-of-interest", "neighbourhood", "seo", "fluid", "viewhelper"],
+    "homepage": "https://yatmo.com",
+    "support": {
+        "docs": "https://documentation.yatmo.com/plugins/typo3",
+        "source": "https://github.com/Yatmo/yatmo-plugin-typo3",
+        "issues": "https://github.com/Yatmo/yatmo-plugin-typo3/issues"
+    },
+    "authors": [
+        { "name": "Yatmo", "email": "support@yatmo.com", "homepage": "https://yatmo.com", "role": "Developer" }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "typo3/cms-core": "^12.4 || ^13.4 || ^14.0",
+        "typo3/cms-fluid": "^12.4 || ^13.4 || ^14.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5 || ^11.0 || ^12.0"
+    },
+    "autoload": {
+        "psr-4": { "Yatmo\\YatmoMap\\": "Classes/" }
+    },
+    "autoload-dev": {
+        "psr-4": { "Yatmo\\YatmoMap\\Tests\\": "Tests/" }
+    },
+    "scripts": {
+        "test": "phpunit Tests/Unit"
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "yatmo_map"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": { "typo3/class-alias-loader": true, "typo3/cms-composer-installers": true }
+    }
+}
