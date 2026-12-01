@@ -2,7 +2,7 @@
 
 [![TER](https://img.shields.io/badge/TER-yatmo__map-orange)](https://extensions.typo3.org/extension/yatmo_map) [![Packagist](https://img.shields.io/packagist/v/yatmo/typo3-yatmo-map)](https://packagist.org/packages/yatmo/typo3-yatmo-map) [![TYPO3](https://img.shields.io/badge/TYPO3-12.4%20|%2013.4%20|%2014-ff8700)](https://get.typo3.org/) [![License](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](LICENSE)
 
-`yatmo_map` adds three Fluid ViewHelpers to a TYPO3 real estate website: an interactive **neighbourhood map** with the places around a property and their travel times, the **nearest points of interest** as plain HTML lists (schools, shops, stations, parks...) and an **indexable neighbourhood text** written for the exact address, in the language of the site. All from [Yatmo](https://yatmo.com), the neighbourhood intelligence API for real estate websites, in 25 countries and 20 languages.
+`yatmo_map` adds three Fluid ViewHelpers to a TYPO3 real estate website: an interactive **neighbourhood map** with the places around a property and their travel times, the **nearest points of interest** as plain HTML lists (schools, shops, stations, parks...) and an **indexable neighbourhood text** written for the exact address, in the language of the site. All from [Yatmo](https://yatmo.com), the neighbourhood intelligence API for real estate websites, in 26 countries and 20 languages.
 
 ![A property page with the Yatmo map, the places around and the neighbourhood text](https://raw.githubusercontent.com/Yatmo/yatmo-laravel/main/docs/screenshot.png)
 
@@ -55,6 +55,8 @@ The map is the Yatmo iframe plugin: places around the property by category, trav
 | `userId` | stable anonymous id of a logged-in visitor | |
 | `country`, `language` | ISO codes | setting, then site language |
 
+**`userId` and caching**: the id is the only key to the addresses that visitor saved. TYPO3 caches a page per frontend user group, not per user, so pass `userId` only from uncached output (a `USER_INT` / non-cacheable plugin action, or a page with `config.no_cache`). In a cached template the first visitor's id would be served to every other visitor of the same groups, with access to their saved addresses. Use an id that cannot be guessed (an HMAC of the user uid with a site secret), never the uid itself.
+
 ### `<yatmo:text>`: the neighbourhood text
 
 Rendered on the server, cached, and indexable: a heading and a paragraph per theme (schools, shops, public transport, access, tourism, nearby cities), with the key places in bold.
@@ -94,4 +96,4 @@ The renderers are pure PHP and unit tested; the service and the ViewHelpers are 
 
 ## Licence
 
-GPL-2.0-or-later, like TYPO3. Yatmo itself is a commercial service with a free trial: [yatmo.com](https://yatmo.com).
+GPL-2.0-or-later, like TYPO3. Yatmo itself is a commercial service with a free trial: [yatmo.com](https://yatmo.com). What the extension shows: [real estate map widget](https://yatmo.com/real-estate-map-widget), [neighbourhood content API](https://yatmo.com/neighbourhood-content-api), [all integrations](https://yatmo.com/integrations).
