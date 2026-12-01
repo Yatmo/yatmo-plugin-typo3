@@ -19,6 +19,8 @@ jobs:
         with:
           php-version: ${{ matrix.php }}
           extensions: intl, gd, mbstring, xml, zip
+      # Test matrix only: Composer refuses TYPO3 12.4 since its free support ended (open advisories fixed in ELTS only).
+      - run: composer config audit.block-insecure false
       - run: composer require "typo3/cms-core:${{ matrix.core }}" "typo3/cms-fluid:${{ matrix.core }}" --no-update --no-interaction
       - run: composer install --no-interaction --no-progress
       - run: composer test
