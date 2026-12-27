@@ -59,7 +59,10 @@ class YatmoService
             $language = $siteLanguage ? (string) $siteLanguage->getLocale()->getLanguageCode() : 'EN';
         }
 
-        return strtoupper(substr((string) $language, 0, 3)) ?: 'EN';
+        $language = strtoupper(substr((string) $language, 0, 3)) ?: 'EN';
+
+        // TYPO3 calls Norwegian Bokmal "nb" and Nynorsk "nn"; Yatmo serves both as NO.
+        return in_array($language, ['NB', 'NN'], true) ? 'NO' : $language;
     }
 
     /**
@@ -197,7 +200,7 @@ class YatmoService
         $url = 'https://' . strtolower($country) . '.yatmo.com/' . $path . '?' . http_build_query($query, '', '&', PHP_QUERY_RFC3986);
         try {
             $response = $this->requestFactory->request($url, 'GET', [
-                'headers' => ['LicenseKey' => $key, 'Accept' => 'application/json', 'X-Yatmo-SDK' => 'yatmo-typo3/1.0.0'],
+                'headers' => ['LicenseKey' => $key, 'Accept' => 'application/json', 'X-Yatmo-SDK' => 'yatmo-typo3/1.0.1'],
                 'timeout' => 15,
                 'http_errors' => false,
             ]);

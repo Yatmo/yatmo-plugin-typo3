@@ -4,7 +4,7 @@ licenseKey =
 # cat=basic/enable/20; type=string; label=Backend key (optional): Used for the server calls (neighbourhood text, places, geocoding) when your licence has a separate backend key. Empty: the licence key is used.
 backendKey =
 
-# cat=basic/enable/30; type=options[AL,AT,AU,BA,BE,BG,CA,CH,CY,DE,ES,FR,GR,HR,IE,IT,LU,MA,ME,MT,NL,PT,RS,SI,UK]; label=Country of your properties
+# cat=basic/enable/30; type=options[AL,AT,AU,BA,BE,BG,CA,CH,CY,DE,ES,FR,GR,HR,IE,IT,LU,MA,ME,MT,NL,NO,PT,RS,SI,TN,UK]; label=Country of your properties
 country = BE
 
 # cat=basic/enable/40; type=string; label=Language: EN, FR, NL, DE... Empty: the language of the current site language.

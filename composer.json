@@ -3,7 +3,7 @@
     "description": "Real estate map, points of interest with travel times and an indexable neighbourhood text on TYPO3 property pages, from Yatmo: three Fluid ViewHelpers (map, places, text), extension settings for the key and defaults, caching. TYPO3 12, 13 and 14.",
     "type": "typo3-cms-extension",
     "license": "GPL-2.0-or-later",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "keywords": ["TYPO3", "extension", "yatmo", "real-estate", "map", "points-of-interest", "neighbourhood", "seo", "fluid", "viewhelper"],
     "homepage": "https://yatmo.com",
     "support": {

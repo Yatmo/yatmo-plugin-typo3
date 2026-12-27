@@ -2,7 +2,7 @@
 
 [![TER](https://img.shields.io/badge/TER-yatmo__map-orange)](https://extensions.typo3.org/extension/yatmo_map) [![Packagist](https://img.shields.io/packagist/v/yatmo/typo3-yatmo-map)](https://packagist.org/packages/yatmo/typo3-yatmo-map) [![TYPO3](https://img.shields.io/badge/TYPO3-12.4%20|%2013.4%20|%2014-ff8700)](https://get.typo3.org/) [![License](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](LICENSE)
 
-`yatmo_map` adds three Fluid ViewHelpers to a TYPO3 real estate website: an interactive **neighbourhood map** with the places around a property and their travel times, the **nearest points of interest** as plain HTML lists (schools, shops, stations, parks...) and an **indexable neighbourhood text** written for the exact address, in the language of the site. All from [Yatmo](https://yatmo.com), the neighbourhood intelligence API for real estate websites, in 26 countries and 20 languages.
+`yatmo_map` adds three Fluid ViewHelpers to a TYPO3 real estate website: an interactive **neighbourhood map** with the places around a property and their travel times, the **nearest points of interest** as plain HTML lists (schools, shops, stations, parks...) and an **indexable neighbourhood text** written for the exact address, in the language of the site. All from [Yatmo](https://yatmo.com), the neighbourhood intelligence API for real estate websites, in 27 countries and 21 languages.
 
 ![A property page with the Yatmo map, the places around and the neighbourhood text](https://raw.githubusercontent.com/Yatmo/yatmo-laravel/main/docs/screenshot.png)
 

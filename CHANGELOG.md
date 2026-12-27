@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 (2026-12-27)
+
+- Norway (`NO`) and Tunisia (`TN`) added to the country setting.
+- Norwegian: a site language `nb` or `nn` is sent to Yatmo as `NO` (Norwegian Bokmål).
+
 ## 1.0.0 (2026-10-02)
 
 - Fluid ViewHelpers `yatmo:map` (iframe plugin), `yatmo:text` (server-rendered, indexable neighbourhood text) and `yatmo:pois` (nearest places with travel times).
